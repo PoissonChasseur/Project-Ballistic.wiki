@@ -3,10 +3,10 @@ Welcome to the Project-Ballistic wiki!
 The project is constructed in some part:
 
 #1) Simulation in Matlab:
-    The objective is to have very high precision in the calculation to have a mathematical reference to compare the 
-    software in other languages (like C, C++, VHDL, Python, ...) with the simulation to find bug and trouble in the 
-    calculation. Matlab has been choose due to the facility to do mathematical programming and because it's very
-    easy to have graphical to see the value of the array in 4D (x, y, z, time).
+The objective is to have very high precision in the calculation to have a mathematical reference to compare the 
+software in other languages (like C, C++, VHDL, Python, ...) with the simulation to find bug and trouble in the 
+calculation. Matlab has been choose due to the facility to do mathematical programming and because it's very
+easy to have graphical to see the value of the array in 4D (x, y, z, time).
 
 #2) Transfer of Matlab to C/C++:
     The implementation will be into a Raspberry Pi or/and a Arduino and C/C++ is very faster than Python, so we need to
