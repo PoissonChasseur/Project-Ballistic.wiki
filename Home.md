@@ -1,6 +1,6 @@
 Welcome to the Project-Ballistic wiki!
 
-The project is constructed in some part:
+The project is constructed in some part (for the moment, we are in part 1 & 2):
 
 #1) Simulation in MATLAB:
 The objective is to have very high precision in the calculation to have a mathematical reference to compare the 
